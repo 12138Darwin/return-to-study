@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="回到书桌">
+  <link rel="manifest" href="./app.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <meta name="theme-color" content="#f7f6ef">
+  <script src="appearance.js"></script>
+  <title>回到书桌 · 我的自习室</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cards.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="notebook.js" defer></script>
+  <script src="account.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="top-inner">
+    <a class="brand" href="#desk"><span class="book-mark" aria-hidden="true"></span>回到书桌</a>
+    <nav aria-label="主导航"><a href="#desk">书桌</a><a href="#cards">学习卡</a><a href="#history">足迹</a><a href="#account">账号</a><button type="button" id="jot">记灵感</button></nav>
+  </div></header>
+  <main id="app" tabindex="-1"></main>
+  <dialog id="idea-dialog" aria-labelledby="idea-title">
+    <form id="idea-form">
+      <div class="section-head"><h2 id="idea-title">记下一闪而过的想法</h2><button class="textlink" type="button" data-close>关闭</button></div>
+      <label class="label" for="idea-text">我的灵感</label>
+      <textarea id="idea-text" maxlength="2000" rows="4" placeholder="比如：下次做资料题，先看单位再看数字。" required></textarea>
+      <div class="actions"><button class="primary" type="submit">收进灵感本</button><a class="textlink" href="#ideas" data-list>查看灵感本</a></div>
+    </form>
+    <div id="idea-saved" hidden aria-live="polite"></div>
+  </dialog>
+  <footer><span id="theme-setting"></span><span class="footer-right" id="storage"></span></footer>
+</body></html>
